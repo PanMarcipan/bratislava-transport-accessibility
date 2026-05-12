@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="735.0" prefWidth="865.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ddvb.TransportController">
+   <children>
+      <ImageView fitHeight="774.0" fitWidth="705.0" preserveRatio="true">
+         <image>
+            <Image url="@../images/map_with_areas_final.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="226.0" fitWidth="257.0" layoutX="625.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/legenda.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
