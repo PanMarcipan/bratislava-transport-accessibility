@@ -48,7 +48,7 @@ The project follows a layered structure:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/PanMarcipan/ddvb.git
+git clone https://github.com/PanMarcipan/bratislava-transport-accessibility.git
 cd ddvb
 ```
 
